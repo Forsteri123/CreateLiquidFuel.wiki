@@ -12,7 +12,7 @@ Key | Value Type | Default Value | Description
 fluid | string | N/A | String representing the namespaced identifier of an fluid if the liquid fuel
 burnTime | integer | `if superHeat 32 else 20` | The amount of ticks that `amountConsumedPerTick`mB of that fluid will light the burner for
 superHeat | boolean | false | If the fluid will superheat the burner
-amountConsumedPerTick | integer | `if superHeat 10Mb else 1Mb` | The amount of fluid consumed per tick
+amountConsumedPerTick | integer | `if superHeat 10 else 1` | The amount of fluid in mB will be consumed per tick
 
 ## Example: 
 `data/example_mod/blaze_burner_fuel/example_fluid.json`
