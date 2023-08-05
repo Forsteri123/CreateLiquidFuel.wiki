@@ -10,8 +10,9 @@ Adding a custom type is quite simple - just set up a basic datapack (more inform
 Key | Value Type | Default Value | Description
 -- | -- | -- | --
 fluid | string | N/A | String representing the namespaced identifier of an fluid if the liquid fuel
-burnTime | integer | 20 | The amount of ticks that 1Mb of that fluid will light the burner for
+burnTime | integer | `if superHeat 32 else 20` | The amount of ticks that `amountConsumedPerTick`mB of that fluid will light the burner for
 superHeat | boolean | false | If the fluid will superheat the burner
+amountConsumedPerTick | integer | `if superHeat 10Mb else 1Mb` | The amount of fluid consumed per tick
 
 ## Example: 
 `data/example_mod/blaze_burner_fuel/example_fluid.json`
@@ -19,6 +20,7 @@ superHeat | boolean | false | If the fluid will superheat the burner
 {
   "fluid": "example_mod:example_fluid",
   "burnTime": 20,
-  "superHeat": false
+  "superHeat": false,
+  "amountConsumedPerTick" : 1
 }
 ```
